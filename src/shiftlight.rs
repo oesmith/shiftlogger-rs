@@ -89,7 +89,7 @@ const RPM_COLOURS_WARM: [Rgb; LED_COUNT] = [
 const RPM_COLOURS_COLD: [Rgb; LED_COUNT] = [BLUE; LED_COUNT];
 
 const CAN_DATA_COLOUR: Rgb = MAGENTA;
-const CLIENT_COLOUR: Rgb = RED;
+const CLIENT_COLOUR: Rgb = BLUE;
 
 /// System status flags shown on the LED bar when RPM is below [`STATUS_RPM_THRESHOLD`].
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
